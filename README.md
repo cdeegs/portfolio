@@ -1,5 +1,6 @@
 ---
 layout: default
+permalink: /
 ---
 # Hi, I'm Charlie Deegan 👋
 
