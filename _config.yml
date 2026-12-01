@@ -1,15 +1,2 @@
-remote_theme: "mmistakes/minimal-mistakes"
-minimal_mistakes_skin: "dark"
-
-title: "Charlie Deegan"
-description: "Finance | FinTech | Data Analytics"
-
-plugins:
-  - jekyll-remote-theme
-  - jekyll-include-cache
-
-defaults:
-  - scope:
-      path: ""
-    values:
-      layout: single
+theme: jekyll-theme-slate
+title: Charlie Deegan | Finance & FinTech
