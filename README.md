@@ -3,7 +3,7 @@
 **Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-<img width="3024" height="4032" alt="DAA98B6F-A150-48E3-BD40-A32BE9EDCB22" src="https://github.com/user-attachments/assets/6469e714-98ee-4ebb-92e3-1af489612721" />
+<img width="500" height="500" alt="DAA98B6F-A150-48E3-BD40-A32BE9EDCB22" src="https://github.com/user-attachments/assets/6469e714-98ee-4ebb-92e3-1af489612721" />
 
 
 
