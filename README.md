@@ -18,7 +18,6 @@ I'm a Finance student at the University of Delaware pursuing a minor in Financia
 
 ## My skills
 
-
 | Skill | My level (1–5) |
 | --- | --- |
 | Excel | 3 |
@@ -28,7 +27,6 @@ I'm a Finance student at the University of Delaware pursuing a minor in Financia
 | Presenting to a team | 4 |
 
 <!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
-
 
 ## My projects
 
