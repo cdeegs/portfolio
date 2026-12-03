@@ -30,6 +30,11 @@ I'm a Finance student at the University of Delaware pursuing a minor in Financia
 
 ## My projects
 
+## My projects
+
+- [My first project](projects/project-1.md)
+- [My second project](projects/project-2.md)
+
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
 
