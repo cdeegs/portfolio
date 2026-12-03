@@ -17,7 +17,15 @@ permalink: /
 I'm a Finance student at the University of Delaware pursuing a minor in Financial Technology. I'm interested in financial analysis, data analytics, and using technology to solve business problems. My goal is to combine my knowledge of finance with technical skills to make better data-driven decisions.
 
 ## My skills
+## My skills
 
+| Skill | My level (1–5) |
+| --- | --- |
+| Excel | 3 |
+| Python | 2 |
+| Data visualization | 4 |
+| Machine learning | 2 |
+| Presenting to a team | 4 |
 <!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
 
 
