@@ -20,13 +20,6 @@ I'm a Finance student at the University of Delaware pursuing a minor in Financia
 
 <!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
 
-| Skill | My level (1–5) |
-| --- | --- |
-| Excel | 3 |
-| Python | 2 |
-| Data visualization | 3 |
-| Machine learning | 2 |
-| Presenting to a team | 4 |
 
 ## My projects
 
