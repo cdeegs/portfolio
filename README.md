@@ -1,7 +1,4 @@
----
-layout: default
-permalink: /
----
+
 # Hi, I'm Charlie Deegan 👋
 
 **Finance student · Future data analyst**
