@@ -1,3 +1,7 @@
+---
+layout: project
+---
+
 # Can we predict which Titanic passengers survived?
 
 ## The business question
